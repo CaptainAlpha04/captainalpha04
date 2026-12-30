@@ -24,8 +24,8 @@ jobs:
       - name: Test
         run: node --test scripts/*/*.test.mjs
 
-      - name: Draw the worm over this year's commits
-        run: node scripts/generate-worm.mjs
+      - name: Draw the snake over this year's commits
+        run: node scripts/generate-snake.mjs
 
       - if: github.event_name != 'pull_request'
         uses: crazy-max/ghaction-github-pages@v4

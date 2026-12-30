@@ -62,14 +62,14 @@
   </picture>
 </p>
 
-<h3><img src="./assets/mark.svg" width="20" alt=""> &nbsp;The worm, eating my commits</h3>
+<h3><img src="./assets/mark.svg" width="20" alt=""> &nbsp;The snake, eating my commits</h3>
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 660px)" srcset="https://raw.githubusercontent.com/CaptainAlpha04/captainalpha04/output/worm-narrow-still.svg">
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/CaptainAlpha04/captainalpha04/output/worm-still.svg">
-    <source media="(max-width: 660px)" srcset="https://raw.githubusercontent.com/CaptainAlpha04/captainalpha04/output/worm-narrow.svg">
-    <img src="https://raw.githubusercontent.com/CaptainAlpha04/captainalpha04/output/worm.svg" width="100%" alt="A year of my contributions scattered over seven dunes, one for each day of the week, with a giant worm swimming through and eating them">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 660px)" srcset="https://raw.githubusercontent.com/CaptainAlpha04/captainalpha04/output/snake-narrow-still.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/CaptainAlpha04/captainalpha04/output/snake-still.svg">
+    <source media="(max-width: 660px)" srcset="https://raw.githubusercontent.com/CaptainAlpha04/captainalpha04/output/snake-narrow.svg">
+    <img src="https://raw.githubusercontent.com/CaptainAlpha04/captainalpha04/output/snake.svg" width="100%" alt="My contribution calendar for the last year, with a snake gliding from square to square and eating the commits">
   </picture>
 </p>
 
