@@ -7,7 +7,7 @@ import { C, liveText, neatline, svg, text } from './kit.mjs';
 
 const SQUARE = ['#ecdbbb', '#f3bd7e', '#e58f4c', '#cf5a37', '#9c2230'];
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-const PLATES = 22, REACH = 12; // Plates in the body, and its length in squares.
+const PLATES = 15, REACH = 12; // Plates in the body, and its length in squares.
 
 // Days as { week, day, level, month }, oldest week first. Weeks start on Sunday, as on GitHub.
 export function layout(days) {
@@ -105,7 +105,7 @@ export function snake({ days, total, narrow = false, still = null }) {
   const seen = new Map(); path.forEach(([x, y], i) => { const k = `${x} ${y}`; if (!seen.has(k)) seen.set(k, at[i]); });
   const box = (c) => `M${f1(px(c.week) - S / 2 + 3)} ${f1(py(c.day) - S / 2)}h${f1(S - 6)}q3 0 3 3v${f1(S - 6)}q0 3 -3 3h${f1(6 - S)}q-3 0 -3 -3v${f1(6 - S)}q0 -3 3 -3z`;
   const squares = `<path fill="${SQUARE[0]}" d="${cells.map(box).join('')}"/>` + [1, 2, 3, 4].map((l) => `<g fill="${SQUARE[l]}">${cells.filter((c) => c.level === l).map((c) => {
-    const s = seen.get(`${c.week} ${c.day}`) - P * 0.55, t = s / SPEED;
+    const s = seen.get(`${c.week} ${c.day}`) - P * 0.85, t = s / SPEED;
     if (now != null) return s < now ? '' : `<path d="${box(c)}"/>`;
     return `<path d="${box(c)}"><animate attributeName="opacity" ${loop} keyTimes="0;${pct(t)};${pct(t + 0.09)};${pct(RUN)};1" values="1;1;0;0;1"/></path>`;
   }).join('')}</g>`).join('');
@@ -125,7 +125,7 @@ export function snake({ days, total, narrow = false, still = null }) {
   const mix = (a, b, t) => '#' + [1, 3, 5].map((i) => Math.round(parseInt(a.slice(i, i + 2), 16) * (1 - t) + parseInt(b.slice(i, i + 2), 16) * t).toString(16).padStart(2, '0')).join('');
   const far = Math.ceil(len + L * 2), use = (stroke, w, n) => `<use href="#way" stroke="${stroke}" stroke-width="${f1(w)}" stroke-dasharray="${f1(n)} ${far}"/>`;
   const shade = plates.filter((_, i) => i % 4 === 0).map((p) => use('#5b3420', p.w + 2, p.n)).join('');
-  const skin = plates.map((p, i) => { const t = i / (PLATES - 1); return use('#f0b36c', p.w, p.n + 1.7) + use(mix('#8f2436', C.night, Math.min(1, t * 1.5)), p.w, p.n); }).join('');
+  const skin = plates.map((p, i) => { const t = i / (PLATES - 1); return use('#f0b36c', p.w - 1.4, p.n + 2.6) + use(mix('#8f2436', C.night, Math.min(1, t * 1.5)), p.w, p.n); }).join('');
   const slide = now != null ? '' : `<animate attributeName="stroke-dashoffset" ${loop} keyTimes="0;${pct(RUN)};1" values="${f1(-len)};0;0"/>`;
   const off = now != null ? ` stroke-dashoffset="${f1(now - len)}"` : '';
   // The head points left, because the line runs from the end of the route to its start.
