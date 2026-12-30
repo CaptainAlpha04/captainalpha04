@@ -66,10 +66,10 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 660px)" srcset="https://raw.githubusercontent.com/CaptainAlpha04/captainalpha04/output/snake-narrow-still.svg">
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/CaptainAlpha04/captainalpha04/output/snake-still.svg">
-    <source media="(max-width: 660px)" srcset="https://raw.githubusercontent.com/CaptainAlpha04/captainalpha04/output/snake-narrow.svg">
-    <img src="https://raw.githubusercontent.com/CaptainAlpha04/captainalpha04/output/snake.svg" width="100%" alt="My contribution calendar for the last year, with a snake gliding from square to square and eating the commits">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 660px)" srcset="./assets/snake-narrow-still.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/snake-still.svg">
+    <source media="(max-width: 660px)" srcset="./assets/snake-narrow.svg">
+    <img src="./assets/snake.svg" width="100%" alt="My contribution calendar for the last year, with a snake gliding from square to square and eating the commits">
   </picture>
 </p>
 
