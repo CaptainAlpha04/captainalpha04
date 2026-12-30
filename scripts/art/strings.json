@@ -1,0 +1,20 @@
+{
+  "displayItalic": ["Muhammad Ali Imran", "contributions in the last year"],
+  "display": ["Golem", "rev", "Urdu LLM", "GitHide"],
+  "displayBold": ["Hello", "question", "answer"],
+  "nastaliq": ["سلام", "سوال", "جواب"],
+  "amiri": ["علی"],
+  "kufi": ["محمد", "علی", "عمران"],
+  "ui": [
+    "Currently arguing with a compiler", "and a theologian, simultaneously.",
+    "Currently arguing with a compiler and a theologian, simultaneously.",
+    "Write equations.", "Get beautiful graphs.",
+    "Write equations. Get beautiful graphs.",
+    "It records your program as it runs.", "When it crashes, step back in time.",
+    "A bilingual assistant, trained by", "our group on one 8 GB laptop GPU.", "A bilingual Urdu and English assistant,", "trained by our group on one 8 GB laptop GPU.",
+    "Share .env files with your team,", "encrypted and self-hosted.",
+    "Python", "TypeScript", "Rust", "C++", "C#", "React", "Next.js", "Node.js", "PyTorch", "Firebase", "Supabase", "Redis", "SQLite", "Docker", "Unity", "Google Cloud"
+  ],
+  "uiBold": ["JAVASCRIPT", "NPM", "RUST", "PYTHON", "QWEN2.5", "RECORDING", "CRASHED", "REWINDING", "ON YOUR MACHINE", "ON THE SERVER", "ON YOUR TEAMMATE'S MACHINE"],
+  "mono": [".env", "y = sin(x) * 2", "y^2 = x^3 - x + 1", "x^2 + y^2 <= 16", "y = e^(-x/4) * cos(3x)", "$ rev python main.py"]
+}

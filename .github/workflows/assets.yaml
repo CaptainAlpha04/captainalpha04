@@ -6,6 +6,8 @@ on:
   workflow_dispatch: {}
   push:
     branches: [ main ]
+  # On pull requests everything is generated as a check, and nothing is published.
+  pull_request: {}
 
 jobs:
   generate:
@@ -15,30 +17,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: Platane/snk@v3
-        id: snake
-        with:
-          github_user_name: CaptainAlpha04
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Fix dist/ ownership
-        # Platane/snk runs as root inside a Docker container, so it creates dist/
-        # owned by root — the non-root runner user can't create new files in it
-        # without this.
-        run: sudo chown -R "$(id -u):$(id -g)" dist
-
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
 
-      - name: Generate signal SVGs
-        run: node scripts/generate-signals.mjs
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Test
+        run: node --test scripts/*/*.test.mjs
 
-      - uses: crazy-max/ghaction-github-pages@v4
+      - name: Draw the worm over this year's commits
+        run: node scripts/generate-worm.mjs
+
+      - if: github.event_name != 'pull_request'
+        uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
