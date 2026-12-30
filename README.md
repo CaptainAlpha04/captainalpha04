@@ -1,92 +1,78 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 660px)" srcset="./assets/banner-narrow-still.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner-still.svg">
+    <source media="(max-width: 660px)" srcset="./assets/banner-narrow.svg">
+    <img src="./assets/banner.svg" width="100%" alt="Muhammad Ali Imran. Currently arguing with a compiler and a theologian, simultaneously. A flock of birds spells hello over hills at dusk.">
+  </picture>
+</p>
 
-<img src="./assets/pixel-banner.svg" width="100%" alt="banner"/>
+<h3><img src="./assets/mark.svg" width="20" alt=""> &nbsp;Selected work</h3>
 
-<br/>
+<p align="center">
+  <a href="https://github.com/CaptainAlpha04/Golem">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 660px)" srcset="./assets/golem-narrow-still.svg">
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/golem-still.svg">
+      <source media="(max-width: 660px)" srcset="./assets/golem-narrow.svg">
+      <img src="./assets/golem.svg" width="100%" alt="Golem. Write equations, get beautiful graphs. JavaScript, on npm.">
+    </picture>
+  </a>
+</p>
 
-<a href="https://github.com/CaptainAlpha04">
-  <img src="https://img.shields.io/badge/GitHub-CaptainAlpha04-7c5cff?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/muhammad-ai/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-7c5cff?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<p align="center">
+  <a href="https://github.com/CaptainAlpha04/rev">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 660px)" srcset="./assets/rev-narrow-still.svg">
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/rev-still.svg">
+      <source media="(max-width: 660px)" srcset="./assets/rev-narrow.svg">
+      <img src="./assets/rev.svg" width="100%" alt="rev. It records your program as it runs. When it crashes, step back in time. Rust.">
+    </picture>
+  </a>
+</p>
 
-</div>
+<p align="center">
+  <a href="https://github.com/CaptainAlpha04/LLM-Project">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 660px)" srcset="./assets/urdu-llm-narrow-still.svg">
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/urdu-llm-still.svg">
+      <source media="(max-width: 660px)" srcset="./assets/urdu-llm-narrow.svg">
+      <img src="./assets/urdu-llm.svg" width="100%" alt="Urdu LLM. A bilingual Urdu and English assistant, trained by our group on one 8 GB laptop GPU. Python, Qwen2.5.">
+    </picture>
+  </a>
+</p>
 
-<br/>
+<p align="center">
+  <a href="https://github.com/CaptainAlpha04/githide">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 660px)" srcset="./assets/githide-narrow-still.svg">
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/githide-still.svg">
+      <source media="(max-width: 660px)" srcset="./assets/githide-narrow.svg">
+      <img src="./assets/githide.svg" width="100%" alt="GitHide. Share .env files with your team, encrypted and self-hosted. Rust.">
+    </picture>
+  </a>
+</p>
 
-```txt
-$ whoami
-> Senior Software Engineer & Systems Architect.
-> I ship AI-native products and then interrogate them about free will.
-> Currently arguing with a compiler and a theologian, simultaneously.
-```
+<h3><img src="./assets/mark.svg" width="20" alt=""> &nbsp;Tools I use</h3>
 
-<br/>
+<p align="center">
+  <picture>
+    <source media="(max-width: 660px)" srcset="./assets/tools-narrow.svg">
+    <img src="./assets/tools.svg" width="100%" alt="Python, TypeScript, Rust, C++, C#, React, Next.js, Node.js, PyTorch, Firebase, Supabase, Redis, SQLite, Docker, Unity and Google Cloud">
+  </picture>
+</p>
 
-### 🧑‍🚀 Pilot Dossier
+<h3><img src="./assets/mark.svg" width="20" alt=""> &nbsp;The snake, eating my commits</h3>
 
-<div align="center">
-<img src="https://github.com/CaptainAlpha04/captainalpha04/blob/output/pilot-dossier.svg" width="100%" alt="pilot dossier"/>
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 660px)" srcset="https://raw.githubusercontent.com/CaptainAlpha04/captainalpha04/output/snake-narrow-still.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/CaptainAlpha04/captainalpha04/output/snake-still.svg">
+    <source media="(max-width: 660px)" srcset="https://raw.githubusercontent.com/CaptainAlpha04/captainalpha04/output/snake-narrow.svg">
+    <img src="https://raw.githubusercontent.com/CaptainAlpha04/captainalpha04/output/snake.svg" width="100%" alt="My contribution calendar for the last year, with a snake gliding from square to square and eating the commits">
+  </picture>
+</p>
 
-<br/>
-
-### ⚙️ Stack
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/-Python-0a0420?style=flat-square&logo=python&logoColor=FFD43B)
-![TypeScript](https://img.shields.io/badge/-TypeScript-0a0420?style=flat-square&logo=typescript&logoColor=3178C6)
-![C++](https://img.shields.io/badge/-C++-0a0420?style=flat-square&logo=cplusplus&logoColor=00599C)
-![C#](https://img.shields.io/badge/-C%23-0a0420?style=flat-square&logo=csharp&logoColor=9B4993)
-![Next.js](https://img.shields.io/badge/-Next.js-0a0420?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/-React-0a0420?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/-Node.js-0a0420?style=flat-square&logo=nodedotjs&logoColor=339933)
-![Firebase](https://img.shields.io/badge/-Firebase-0a0420?style=flat-square&logo=firebase&logoColor=FFCA28)
-![Supabase](https://img.shields.io/badge/-Supabase-0a0420?style=flat-square&logo=supabase&logoColor=3ECF8E)
-![Redis](https://img.shields.io/badge/-Redis-0a0420?style=flat-square&logo=redis&logoColor=DC382D)
-![Docker](https://img.shields.io/badge/-Docker-0a0420?style=flat-square&logo=docker&logoColor=2496ED)
-![Unity](https://img.shields.io/badge/-Unity-0a0420?style=flat-square&logo=unity&logoColor=white)
-![LangChain](https://img.shields.io/badge/-LangChain-0a0420?style=flat-square&logoColor=white)
-![GCP](https://img.shields.io/badge/-Google_Cloud-0a0420?style=flat-square&logo=googlecloud&logoColor=4285F4)
-
-</div>
-
-### 🌌 Wired into
-
-<div align="center">
-&nbsp;&nbsp; Agentic AI & LLM systems &nbsp;·&nbsp; Distributed system architecture &nbsp;·&nbsp; Theoretical physics &nbsp;·&nbsp; Speculative-fiction worldbuilding &nbsp;·&nbsp; Philosophy & theology &nbsp;·&nbsp; Game & simulation design
-</div>
-
-<br/>
-
-### 📡 Mission Telemetry
-
-<div align="center">
-<img src="https://github.com/CaptainAlpha04/captainalpha04/blob/output/mission-telemetry.svg" width="100%" alt="mission telemetry"/>
-</div>
-
-<br/>
-
-### 🛰️ Mission Log
-
-<div align="center">
-<img src="https://github.com/CaptainAlpha04/captainalpha04/blob/output/mission-log.svg" width="100%" alt="mission log"/>
-</div>
-
-<br/>
-
-### 🐍 Snake, eating my commits
-
-<div align="center">
-  <img src="https://github.com/CaptainAlpha04/captainalpha04/blob/output/github-contribution-grid-snake-dark.svg" 
-  width="100%" alt="snake game eating contribution graph"/>
-</div>
-
-<br/>
-
-<div align="center">
-<img src="https://github.com/CaptainAlpha04/captainalpha04/blob/output/signal-footer.svg" width="100%" alt="signal footer"/>
-</div>
-
+<p align="center">
+  <a href="https://www.linkedin.com/in/muhammad-ai/"><b>LinkedIn</b></a>
+</p>

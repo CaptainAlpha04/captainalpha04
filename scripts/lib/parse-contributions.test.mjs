@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parseTotalContributions, parseContributionDays } from './parse-contributions.mjs';
+import { parseContributionDays, parseTotalContributions } from './parse-contributions.mjs';
 
 const HEADER_FIXTURE = `
     <h2 tabindex="-1" id="js-contribution-activity-description" class="f4 text-normal mb-2">
@@ -8,12 +8,6 @@ const HEADER_FIXTURE = `
       contributions
         in the last year
     </h2>
-`;
-
-const DAYS_FIXTURE = `
-<td data-ix="1" data-date="2025-07-08" id="contribution-day-component-0-1" data-level="0" role="gridcell" class="ContributionCalendar-day"></td>
-<td data-ix="0" data-date="2025-07-06" id="contribution-day-component-0-0" data-level="2" role="gridcell" class="ContributionCalendar-day"></td>
-<td data-ix="2" data-date="2025-07-07" id="contribution-day-component-0-2" data-level="0" role="gridcell" class="ContributionCalendar-day"></td>
 `;
 
 test('parseTotalContributions reads the comma-formatted count from the header', () => {
@@ -24,11 +18,13 @@ test('parseTotalContributions throws a clear error when the header is missing', 
   assert.throws(() => parseTotalContributions('<html></html>'), /Could not find total contributions/);
 });
 
-test('parseContributionDays extracts date + active flag and sorts ascending', () => {
-  const days = parseContributionDays(DAYS_FIXTURE);
-  assert.deepEqual(days, [
-    { date: '2025-07-06', active: true },
-    { date: '2025-07-07', active: false },
-    { date: '2025-07-08', active: false },
-  ]);
+test('parseContributionDays reads dates and levels, oldest first', () => {
+  const cell = (i) => `<td data-ix="${i}" data-date="${new Date(Date.UTC(2026, 0, 1) + i * 864e5).toISOString().slice(0, 10)}" id="x" data-level="${i % 5}" role="gridcell"></td>`;
+  const days = parseContributionDays(Array.from({ length: 365 }, (_, i) => cell(364 - i)).join('\n'));
+  assert.deepEqual(days[1], { date: '2026-01-02', level: 1 });
+  assert.equal(days.length, 365);
+});
+
+test('parseContributionDays refuses a page without a full year', () => {
+  assert.throws(() => parseContributionDays('<html></html>'), /found 0/);
 });
